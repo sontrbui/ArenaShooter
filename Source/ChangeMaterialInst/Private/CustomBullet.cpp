@@ -85,10 +85,6 @@ void ACustomBullet::OnHit(UPrimitiveComponent* HitComp, AActor* OtherActor, UPri
 			    for (int32 i = 0; i < MatCount; ++i)
 			    {
 				    OriginalMaterials.Add(SkelMesh->GetMaterial(i));
-			    }
-
-			    for (int32 i = 0; i < MatCount; ++i)
-			    {
 			    	SkelMesh->CreateAndSetMaterialInstanceDynamic(i)->SetVectorParameterValue(FName(TEXT("Paint Tint")), CharacterHitColor);
 			    }
 
